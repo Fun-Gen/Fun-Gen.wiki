@@ -5,7 +5,9 @@ Welcome to the Fun Gen's wiki!
 Follow instructions on https://testflight.apple.com/join/pxGzy4fR to install the beta version of Fun Gen.
 
 
-## Test Account User Sign In
+## User Sign In Test Account
 
-Email: test123@gmail.com
-Password: 123123
+|Email|Password|
+|--|--|
+|test123@gmail.com|123123|
+|test@test.test|testtest|
