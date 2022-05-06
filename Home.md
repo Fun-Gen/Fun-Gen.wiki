@@ -1,5 +1,9 @@
 Welcome to the Fun Gen's wiki!
 
+## Development Setup
+
+See [Setup](./Setup) page for more details.
+
 ## Common Issues
 
 To resolve common compile time errors that happen after pulling a new branch:
