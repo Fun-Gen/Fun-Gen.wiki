@@ -12,6 +12,7 @@ To resolve common compile time errors that happen after pulling a new branch:
 
 1. Make sure you have an iPhone simulator selected as the run destination
 2. If you are getting multiple errors, click on menu item File > Packages > Resolve Package Versions
+3. Adding too many options/friends when creating an activity results in the create button being covered
 
 ## Installation
 
