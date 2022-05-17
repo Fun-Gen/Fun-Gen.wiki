@@ -6,7 +6,11 @@ Fun Gen is an iOS app with a user created list of activities in a friend, cowork
 
 ## Installation
 
-Follow instructions on https://testflight.apple.com/join/pxGzy4fR to install the beta version of Fun Gen. Since it is an app, to run it you should be able to tap on the app icon from the home page and the app will open.
+Follow instructions on https://testflight.apple.com/join/pxGzy4fR to install the beta version of Fun Gen.
+
+## How to use
+
+After installation, the app icon will appear on the home page to allow users to access the app by tapping on the app icon. The user will then be prompted to either sign in with a previously made account or sign up by creating a new account with a unique email and password. By pressing the “+” button located at the top right of the screen, users will be able to create new polls by entering the requested information in each of the given text boxes. Polls created by the user will be stored and listed on the home page to allow users to access their own polls at any given time. By clicking on any of the given polls, the user will be redirected to the polling page allowing users to either randomly select or vote on a particular option with their friends.
 
 ## Known Bugs
 
