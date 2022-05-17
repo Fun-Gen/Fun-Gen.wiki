@@ -19,5 +19,6 @@ Follow instructions on https://testflight.apple.com/join/pxGzy4fR to install the
 
 ## Report bugs
 Use GitHub Issues to report bugs
-To submit a bug report click on Issues --> New Issue --> [NameOfView] brief description of bug --> For Frontend UI
+
+To submit a bug report click on Issues --> New Issue --> [NameOfView] brief description of bug --> For UI bugs, please describe the expected or intended interaction and what actually happened instead and include the screenshot of error.
 
