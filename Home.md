@@ -10,7 +10,14 @@ Fun Gen is an iOS app with a user created list of activities in a friend, cowork
 
 Follow instructions on https://testflight.apple.com/join/pxGzy4fR to install the beta version of Fun Gen. Since it is an app, to run it you should be able to tap on the app icon from the home page and the app will open.
 
-## Report bugs
+## Known Bugs
+
+- Adding too many options/friends when creating an activity results in the create button being covered
+- Can't unvote a poll option
+- Cannot click on entire option button
+
+## Report Bugs
+
 Use GitHub Issues to report bugs
 
 To submit a bug report click on Issues --> New Issue --> [NameOfView] brief description of bug --> For UI bugs, please describe the expected or intended interaction and what actually happened instead and include the screenshot of error.
