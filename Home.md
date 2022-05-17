@@ -18,5 +18,5 @@ To resolve common compile time errors that happen after pulling a new branch:
 Follow instructions on https://testflight.apple.com/join/pxGzy4fR to install the beta version of Fun Gen.
 
 ## Report bugs
-Use GitHub Actions to report issues
+Use GitHub Issues to report bugs
 
